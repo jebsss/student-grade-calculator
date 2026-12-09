@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jebsss.github.io/student-grade-calculator/sitemap.xml
